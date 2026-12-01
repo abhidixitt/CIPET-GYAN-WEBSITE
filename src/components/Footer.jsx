@@ -3,9 +3,9 @@ import { Link } from "react-router-dom";
 import logoAsset from "../assets/cipet-logo.jpeg";
 
 const footerLinks = [
-  ["Our Services", "/services"], ["Careers & Jobs", "/careers"], ["Education", "/education"],
-  ["About Us", "/about"], ["Contact Us", "/contact/"], ["Disclaimer", "/disclaimer"],
-  ["Privacy Policy", "/privacy-policy"], ["Terms & Conditions", "/terms-and-conditions"], ["Refund Policy", "/refund-policy"],
+  ["Our Services", "/services/"], ["Careers & Jobs", "/careers/"], ["Education", "/education/"],
+  ["About Us", "/about/"], ["Contact Us", "/contact/"], ["Disclaimer", "/disclaimer/"],
+  ["Privacy Policy", "/privacy-policy/"], ["Terms & Conditions", "/terms-and-conditions/"], ["Refund Policy", "/refund-policy/"],
 ];
 const Footer = () => <footer className="site-footer">
   <div className="page-container footer-grid">
