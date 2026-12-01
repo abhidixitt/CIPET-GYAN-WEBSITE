@@ -1,7 +1,7 @@
 import { ArrowDown, ArrowRight, ArrowUpRight, BookOpen, BriefcaseBusiness, Check, GraduationCap, Handshake, MessageSquareText, ShieldCheck } from "lucide-react";
 import { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import brandHero from "../assets/01_Brand_Hero.jpg";
+const brandHero = "/images/brand-hero.jpg";
 import industryHero from "../assets/plastic industry.jfif";
 import { industries, services } from "../data/siteContent";
 import PlatformShowcase from "../components/PlatformShowcase";
