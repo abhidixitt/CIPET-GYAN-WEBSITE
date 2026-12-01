@@ -4,6 +4,14 @@ import { createServer } from "vite";
 
 const outputRoot = path.resolve("dist");
 const logoUrl = "https://cipetgyan.me/cipet-gyan-logo.jpeg";
+const buildManifest = JSON.parse(await readFile(path.join(outputRoot, ".vite", "manifest.json"), "utf8"));
+const assetUrlsByName = new Map();
+for (const [key, asset] of Object.entries(buildManifest)) {
+  const sourcePath = asset.src || key;
+  if (asset.file && /\.(?:avif|gif|jfif|jpe?g|png|svg|webp)$/i.test(sourcePath)) {
+    assetUrlsByName.set(path.posix.basename(sourcePath), `/${asset.file}`);
+  }
+}
 const routes = [
   ["/", "CIPET GYAN | Plastics & Polymer Knowledge, Careers and Support", "Independent plastics and polymer platform for technical education, career support, recruitment assistance and industrial consultancy."],
   ["/about", "About CIPET GYAN | Independent Plastics & Polymer Platform", "Learn about CIPET GYAN, an independent technical education, career support and industry guidance platform."],
@@ -45,7 +53,10 @@ function withMetadata(html, route, title, description) {
 }
 
 for (const [route, title, description] of routes) {
-  const renderedApp = render(route);
+  const renderedApp = render(route).replace(/\/src\/assets\/([^"'\s)]+)/g, (source, encodedName) => {
+    const assetUrl = assetUrlsByName.get(path.posix.basename(decodeURIComponent(encodedName)));
+    return assetUrl || source;
+  });
   let page = withMetadata(baseHtml, route, title, description)
     .replace('<div id="root"></div>', `<div id="root">${renderedApp}</div>`);
   if (route !== "/") {
