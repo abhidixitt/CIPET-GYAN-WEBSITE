@@ -36,7 +36,7 @@ const PrivacyPolicy = () => {
       </section>
       <section className="privacy-policy-section">
         <h2>Retention and deletion</h2>
-        <p>Use <strong>My Profile &gt; Delete Account</strong> to delete your account in the app. On successful deletion, we delete the account and associated profile, purchase-access records and individual mock answers from our active account systems. Some transaction reports and records required for accounting, legal, security or fraud-prevention purposes, and non-identifying aggregate test statistics, may be retained for as long as needed for those purposes. Payment providers may retain their own records under their policies and legal duties. See our <Link to="/delete-account">account deletion page</Link> for deletion without the app.</p>
+        <p>Use <strong>My Profile &gt; Delete Account</strong> to delete your account in the app. On successful deletion, we delete the account and associated profile, purchase-access records and individual mock answers from our active account systems. Some transaction reports and records required for accounting, legal, security or fraud-prevention purposes, and non-identifying aggregate test statistics, may be retained for as long as needed for those purposes. Payment providers may retain their own records under their policies and legal duties. See our <Link to="/delete-account/">account deletion page</Link> for deletion without the app.</p>
       </section>
       <section className="privacy-policy-section">
         <h2>Age and security</h2>

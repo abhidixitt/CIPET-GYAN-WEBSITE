@@ -4,10 +4,10 @@ import { Link, useLocation } from "react-router-dom";
 
 const links = [
   { label: "Home", href: "/" },
-  { label: "About", href: "/about" },
-  { label: "Services", href: "/services" },
-  { label: "Careers & Jobs", href: "/careers" },
-  { label: "Education", href: "/education" },
+  { label: "About", href: "/about/" },
+  { label: "Services", href: "/services/" },
+  { label: "Careers & Jobs", href: "/careers/" },
+  { label: "Education", href: "/education/" },
 ];
 
 const Navbar = () => {

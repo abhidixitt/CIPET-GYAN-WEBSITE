@@ -15,20 +15,20 @@ const Home = () => (
         <h1>Empowering the Plastics &amp; Polymer Industry Through Knowledge, Careers and Technical Excellence</h1>
         <p>Your independent platform for technical education, recruitment support, career development and industrial consultancy.</p>
         <div className="hero-actions">
-          <Link className="button button-primary" to="/services">Explore our services <ArrowRight size={17} /></Link>
-          <Link className="button button-ghost" to="/careers">Find job opportunities <ArrowUpRight size={16} /></Link>
+          <Link className="button button-primary" to="/services/">Explore our services <ArrowRight size={17} /></Link>
+          <Link className="button button-ghost" to="/careers/">Find job opportunities <ArrowUpRight size={16} /></Link>
         </div>
         <a className="hero-scroll" href="#about"><ArrowDown size={16} /> Discover CIPET GYAN</a>
       </div>
       <div className="hero-caption">Technical Knowledge <i /> Career Support <i /> Industrial Consultancy</div>
     </section>
 
-    <div className="independence-note"><div className="page-container"><ShieldCheck size={18} aria-hidden="true" /><p><strong>Independent platform:</strong> CIPET GYAN is not an official CIPET branch, government organisation or authorised affiliate unless confirmed through written authorisation.</p><Link to="/disclaimer">Read disclaimer</Link></div></div>
+    <div className="independence-note"><div className="page-container"><ShieldCheck size={18} aria-hidden="true" /><p><strong>Independent platform:</strong> CIPET GYAN is not an official CIPET branch, government organisation or authorised affiliate unless confirmed through written authorisation.</p><Link to="/disclaimer/">Read disclaimer</Link></div></div>
 
     <section className="section-pad about-intro" id="about">
       <div className="page-container split-intro">
         <div><span className="eyebrow">ABOUT CIPET GYAN</span><h2>Connecting technical learning with industry needs.</h2></div>
-        <div><p>CIPET GYAN is an independent technical education, career guidance, recruitment support and industrial consultancy platform focused on the plastics, polymer and allied industries.</p><p>Our objective is to bridge technical education, industrial requirements and employment opportunities through knowledge-based resources and professional support.</p><Link className="text-action" to="/about">Read more about us <ArrowRight size={16} /></Link></div>
+        <div><p>CIPET GYAN is an independent technical education, career guidance, recruitment support and industrial consultancy platform focused on the plastics, polymer and allied industries.</p><p>Our objective is to bridge technical education, industrial requirements and employment opportunities through knowledge-based resources and professional support.</p><Link className="text-action" to="/about/">Read more about us <ArrowRight size={16} /></Link></div>
       </div>
       <div className="page-container about-photo-banner"><img src={brandHero} alt="Plastic processing machines in a modern factory" /><span>Materials <i /> Processes <i /> People</span></div>
       <div className="page-container value-cards">
@@ -40,8 +40,8 @@ const Home = () => (
 
     <section className="section-pad services-preview" id="services">
       <div className="page-container">
-        <div className="section-title-row"><div><span className="eyebrow">WHAT WE DO</span><h2>Technical support for every step forward.</h2></div><Link className="text-action" to="/services">View all 10 services <ArrowRight size={16} /></Link></div>
-        <div className="service-card-grid home-service-grid">{services.map((service) => <Link className="service-card home-service-card" to={`/services#${service.slug}`} key={service.slug}>
+        <div className="section-title-row"><div><span className="eyebrow">WHAT WE DO</span><h2>Technical support for every step forward.</h2></div><Link className="text-action" to="/services/">View all 10 services <ArrowRight size={16} /></Link></div>
+        <div className="service-card-grid home-service-grid">{services.map((service) => <Link className="service-card home-service-card" to={`/services/#${service.slug}`} key={service.slug}>
           {service.image ? <img src={service.image} alt={service.alt} loading="lazy" /> : <span className="service-card-placeholder"><Check /></span>}
           <div className="service-card-body"><span className="service-number">{service.number} / SERVICE</span><h3>{service.title}</h3><p>{service.summary}</p><span className="service-card-link">Learn more <ArrowUpRight size={15} /></span></div>
         </Link>)}</div>
@@ -55,11 +55,11 @@ const Home = () => (
     </section>
 
     <section className="career-band" id="careers">
-      <div className="page-container career-band-inner"><div><span className="eyebrow">CAREERS &amp; OPPORTUNITIES</span><h2>Find your next opportunity in plastics and polymer.</h2><p>Explore job updates, candidate support and recruitment coordination for technical roles.</p></div><div className="career-actions"><Link className="button button-light" to="/careers">Explore careers <ArrowRight size={16} /></Link><Link className="button button-outline-light" to="/contact/?type=candidate">Submit your resume</Link><a className="career-whatsapp" href="https://whatsapp.com/channel/0029Vamhez14inotQigdgn2C" target="_blank" rel="noreferrer">Follow job updates <ArrowUpRight size={15} /></a></div></div>
+      <div className="page-container career-band-inner"><div><span className="eyebrow">CAREERS &amp; OPPORTUNITIES</span><h2>Find your next opportunity in plastics and polymer.</h2><p>Explore job updates, candidate support and recruitment coordination for technical roles.</p></div><div className="career-actions"><Link className="button button-light" to="/careers/">Explore careers <ArrowRight size={16} /></Link><Link className="button button-outline-light" to="/contact/?type=candidate">Submit your resume</Link><a className="career-whatsapp" href="https://whatsapp.com/channel/0029Vamhez14inotQigdgn2C" target="_blank" rel="noreferrer">Follow job updates <ArrowUpRight size={15} /></a></div></div>
     </section>
 
     <section className="section-pad learning-section" id="education">
-      <div className="page-container learning-grid"><div><span className="eyebrow">LEARNING &amp; EDUCATION</span><h2>Build practical knowledge with a clearer study path.</h2><p>Explore technical notes, syllabus guidance, previous-year practice, and learning resources for plastics and polymer subjects.</p><Link className="button button-primary" to="/education">Explore education <ArrowRight size={16} /></Link></div><div className="learning-tiles"><article><BookOpen /><strong>Technical notes</strong><span>Processing, testing and materials</span></article><article><GraduationCap /><strong>Course guidance</strong><span>Diploma and degree pathways</span></article><article><ShieldCheck /><strong>Industry readiness</strong><span>Interview and practical topics</span></article></div></div>
+      <div className="page-container learning-grid"><div><span className="eyebrow">LEARNING &amp; EDUCATION</span><h2>Build practical knowledge with a clearer study path.</h2><p>Explore technical notes, syllabus guidance, previous-year practice, and learning resources for plastics and polymer subjects.</p><Link className="button button-primary" to="/education/">Explore education <ArrowRight size={16} /></Link></div><div className="learning-tiles"><article><BookOpen /><strong>Technical notes</strong><span>Processing, testing and materials</span></article><article><GraduationCap /><strong>Course guidance</strong><span>Diploma and degree pathways</span></article><article><ShieldCheck /><strong>Industry readiness</strong><span>Interview and practical topics</span></article></div></div>
     </section>
 
     <PlatformShowcase />
