@@ -38,7 +38,7 @@ const Navbar = () => {
             <Link key={link.href} to={link.href} onClick={() => setIsOpen(false)}>{link.label}</Link>
           ))}
         </nav>
-        <Link className="nav-cta" to="/contact">Contact us <ArrowUpRight size={16} aria-hidden="true" /></Link>
+        <Link className="nav-cta" to="/contact/">Contact us <ArrowUpRight size={16} aria-hidden="true" /></Link>
         <button className="menu-toggle" type="button" aria-label={isOpen ? "Close menu" : "Open menu"} aria-expanded={isOpen} onClick={() => setIsOpen((value) => !value)}>
           {isOpen ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
         </button>
