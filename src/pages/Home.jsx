@@ -1,9 +1,24 @@
 import { ArrowDown, ArrowRight, ArrowUpRight, BookOpen, BriefcaseBusiness, Check, GraduationCap, Handshake, MessageSquareText, ShieldCheck } from "lucide-react";
-import { Link } from "react-router-dom";
+import { useEffect, useState } from "react";
+import { Link, useLocation } from "react-router-dom";
 import brandHero from "../assets/01_Brand_Hero.jpg";
 import industryHero from "../assets/plastic industry.jfif";
 import { industries, services } from "../data/siteContent";
 import PlatformShowcase from "../components/PlatformShowcase";
+
+const AppComingSoonNotice = () => {
+  const { search } = useLocation();
+  const [isVisible, setIsVisible] = useState(false);
+
+  useEffect(() => {
+    const frame = window.requestAnimationFrame(() => {
+      setIsVisible(new URLSearchParams(search).get("app") === "coming-soon");
+    });
+    return () => window.cancelAnimationFrame(frame);
+  }, [search]);
+
+  return isVisible ? <div className="page-container"><p className="app-coming-soon" role="status">The CIPET GYAN app will be available soon. Please check back later.</p></div> : null;
+};
 
 const Home = () => (
   <main>
@@ -22,6 +37,8 @@ const Home = () => (
       </div>
       <div className="hero-caption">Technical Knowledge <i /> Career Support <i /> Industrial Consultancy</div>
     </section>
+
+    <AppComingSoonNotice />
 
     <div className="independence-note"><div className="page-container"><ShieldCheck size={18} aria-hidden="true" /><p><strong>Independent platform:</strong> CIPET GYAN is not an official CIPET branch, government organisation or authorised affiliate unless confirmed through written authorisation.</p><Link to="/disclaimer/">Read disclaimer</Link></div></div>
 
