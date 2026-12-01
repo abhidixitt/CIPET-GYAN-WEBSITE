@@ -55,7 +55,7 @@ const Home = () => (
     </section>
 
     <section className="career-band" id="careers">
-      <div className="page-container career-band-inner"><div><span className="eyebrow">CAREERS &amp; OPPORTUNITIES</span><h2>Find your next opportunity in plastics and polymer.</h2><p>Explore job updates, candidate support and recruitment coordination for technical roles.</p></div><div className="career-actions"><Link className="button button-light" to="/careers">Explore careers <ArrowRight size={16} /></Link><Link className="button button-outline-light" to="/contact?type=candidate">Submit your resume</Link><a className="career-whatsapp" href="https://whatsapp.com/channel/0029Vamhez14inotQigdgn2C" target="_blank" rel="noreferrer">Follow job updates <ArrowUpRight size={15} /></a></div></div>
+      <div className="page-container career-band-inner"><div><span className="eyebrow">CAREERS &amp; OPPORTUNITIES</span><h2>Find your next opportunity in plastics and polymer.</h2><p>Explore job updates, candidate support and recruitment coordination for technical roles.</p></div><div className="career-actions"><Link className="button button-light" to="/careers">Explore careers <ArrowRight size={16} /></Link><Link className="button button-outline-light" to="/contact/?type=candidate">Submit your resume</Link><a className="career-whatsapp" href="https://whatsapp.com/channel/0029Vamhez14inotQigdgn2C" target="_blank" rel="noreferrer">Follow job updates <ArrowUpRight size={15} /></a></div></div>
     </section>
 
     <section className="section-pad learning-section" id="education">
@@ -68,8 +68,8 @@ const Home = () => (
 
     <section className="mission-section"><div className="page-container mission-grid"><article><span className="eyebrow">OUR MISSION</span><h2>Empower learners, professionals and organisations.</h2><p>Through technical education, career development, recruitment assistance and industry-oriented consultancy.</p></article><article><span className="eyebrow">OUR VISION</span><h2>A trusted independent industry knowledge platform.</h2><p>For career opportunities, technical guidance and professional connections in plastics and polymer.</p></article></div></section>
 
-    <section className="contact-band" id="contact"><div className="page-container contact-band-inner"><div><span className="eyebrow">START A CONVERSATION</span><h2>Have a technical, career or recruitment enquiry?</h2><p>Tell us what support you are looking for.</p></div><Link className="button button-primary" to="/contact">Contact CIPET GYAN <ArrowRight size={16} /></Link></div></section>
-    <Link className="floating-enquiry-button" to="/contact" aria-label="Open enquiry form"><MessageSquareText size={18} aria-hidden="true" /><span>Enquiry</span></Link>
+    <section className="contact-band" id="contact"><div className="page-container contact-band-inner"><div><span className="eyebrow">START A CONVERSATION</span><h2>Have a technical, career or recruitment enquiry?</h2><p>Tell us what support you are looking for.</p></div><Link className="button button-primary" to="/contact/">Contact CIPET GYAN <ArrowRight size={16} /></Link></div></section>
+    <Link className="floating-enquiry-button" to="/contact/" aria-label="Open enquiry form"><MessageSquareText size={18} aria-hidden="true" /><span>Enquiry</span></Link>
   </main>
 );
 
