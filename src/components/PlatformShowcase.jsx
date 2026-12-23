@@ -17,14 +17,14 @@ import reviewPaper from "../assets/reviews/review-paper-redacted.jpg";
 import reviewEasy from "../assets/reviews/review-easy-redacted.jpg";
 
 const slides = [
-  [learningMaterials, "Learning materials", "Choose between PDFs and video learning."],
-  [myCourses, "My courses", "Open learning resources from one place."],
-  [news, "News & updates", "Stay informed about new learning content."],
-  [mockTests, "Mock tests", "Practise questions and review your progress."],
-  [myProfile, "My profile", "Keep account and support details close."],
-  [contentLibrary, "Content library", "Browse academic and entrance resources."],
+  [learningMaterials, "Learning materials", "PDF and video resources."],
+  [myCourses, "My courses", "Your learning resources."],
+  [news, "News & updates", "New learning content."],
+  [mockTests, "Mock tests", "Practice and review."],
+  [myProfile, "My profile", "Account details."],
+  [contentLibrary, "Content library", "Academic and entrance resources."],
   [signIn, "Sign in", "Access your learning space."],
-  [resetPassword, "Reset password", "Recover access to your learning account."],
+  [resetPassword, "Reset password", "Recover account access."],
 ];
 const reviews = [
   [reviewSupport, "CIPET learner", "Thanks for your support in getting this paper."],
@@ -45,12 +45,12 @@ const PlatformShowcase = () => {
   }, []);
   const shift = (direction) => setActive((index) => (index + direction + slides.length) % slides.length);
   return <>
-    <section className="platform-promo"><div className="page-container platform-promo-grid"><div><span className="eyebrow">THE CIPET GYAN LEARNING PLATFORM</span><h2>Study materials and learning tools, together.</h2><p>The existing student learning experience remains part of CIPET GYAN. Take a look at its video tour and app screens.</p><a className="button button-primary" href={videoUrl} target="_blank" rel="noreferrer"><PlayCircle size={17} /> Watch on YouTube</a></div><video controls preload="metadata" aria-label="CIPET GYAN learning platform promo video"><source src="/videos/cipet-gyan-promo.mp4" type="video/mp4" />Your browser does not support the promo video.</video></div></section>
-    <section className="platform-screens"><div className="page-container"><div className="section-title-row"><div><span className="eyebrow">APP SCREENS</span><h2>Keep learning resources close at hand.</h2></div><p className="showcase-intro">A preview of screens from the existing CIPET GYAN learning app.</p></div>
+    <section className="platform-promo"><div className="page-container platform-promo-grid"><div><span className="eyebrow">LEARNING APP</span><h2>Learning resources in one place.</h2><p>Courses, notes and mock tests.</p><a className="button button-primary" href={videoUrl} target="_blank" rel="noreferrer"><PlayCircle size={17} /> Watch video</a></div><video controls preload="metadata" aria-label="CIPET GYAN learning platform promo video"><source src="/videos/cipet-gyan-promo.mp4" type="video/mp4" />Your browser does not support the promo video.</video></div></section>
+    <section className="platform-screens"><div className="page-container"><div className="section-title-row"><div><span className="eyebrow">APP SCREENS</span><h2>Explore the learning app.</h2></div></div>
       <div className="platform-carousel"><button type="button" className="platform-arrow" onClick={() => shift(-1)} aria-label="Previous app screen"><ArrowLeft /></button><figure><img src={slides[active][0]} alt={`CIPET GYAN app: ${slides[active][1]}`} /><figcaption><strong>{slides[active][1]}</strong><span>{slides[active][2]}</span></figcaption></figure><button type="button" className="platform-arrow" onClick={() => shift(1)} aria-label="Next app screen"><ArrowRight /></button></div>
       <div className="platform-dots" aria-label="Select app screen">{slides.map((slide, index) => <button key={slide[1]} type="button" className={active === index ? "is-active" : ""} aria-label={`Show ${slide[1]}`} aria-current={active === index ? "true" : undefined} onClick={() => setActive(index)} />)}</div>
     </div></section>
-    <section className="platform-reviews"><div className="page-container"><div className="section-title-row"><div><span className="eyebrow">STUDENT REVIEWS</span><h2>Feedback from CIPET learners.</h2></div><p className="showcase-intro">Messages shared by learners. Names, contact details and documents are redacted.</p></div><div className="testimonial-grid">{reviews.map(([image, name, quote], index) => <article className="testimonial-card" key={`${name}-${index}`}><img src={image} alt="Redacted student review screenshot" loading="lazy" /><strong>{name}</strong><p>“{quote}”</p></article>)}</div></div></section>
+    <section className="platform-reviews"><div className="page-container"><div className="section-title-row"><div><span className="eyebrow">STUDENT REVIEWS</span><h2>What learners say.</h2></div></div><div className="testimonial-grid">{reviews.map(([image, name, quote], index) => <article className="testimonial-card" key={`${name}-${index}`}><img src={image} alt="Redacted student review screenshot" loading="lazy" /><strong>{name}</strong><p>“{quote}”</p></article>)}</div></div></section>
   </>;
 };
 export default PlatformShowcase;
