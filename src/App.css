@@ -464,6 +464,7 @@ html { scroll-padding-top: 92px; }
 .contact-selected-panel .form-heading h3 { margin: 0; color: var(--color-navy); font-size: 1.2rem; }
 .contact-direct-section { padding: 48px 0; background: #edf4f6; }
 .contact-direct-inner { display: grid; grid-template-columns: 1fr minmax(290px,.7fr); gap: 35px; align-items: center; }
+.contact-email-list { display: grid; gap: 10px; }
 .contact-direct-inner h2 { font-size: 1.65rem; }
 .contact-safety-note { display: flex; gap: 10px; align-items: flex-start; padding-top: 18px; padding-bottom: 28px; color: var(--color-muted); }
 .contact-safety-note svg { flex: 0 0 auto; color: #168b91; }

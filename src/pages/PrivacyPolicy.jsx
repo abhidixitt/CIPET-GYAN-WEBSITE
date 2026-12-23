@@ -50,7 +50,7 @@ const PrivacyPolicy = () => {
       </section>
       <section className="privacy-policy-section">
         <h2>Changes and contact</h2>
-        <p>We may update this policy and will show the revised date when we do. For privacy questions or deletion help, contact <a href="mailto:abhishekdixit9719@gmail.com">abhishekdixit9719@gmail.com</a>.</p>
+        <p>We may update this policy and will show the revised date when we do. For privacy questions or deletion help, contact <a href="mailto:support@cipetgyan.me">support@cipetgyan.me</a>.</p>
       </section>
       <p className="privacy-policy-home"><Link to="/">Return to CIPET GYAN</Link></p>
     </main>

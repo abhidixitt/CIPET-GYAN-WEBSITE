@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { ArrowRight, ArrowUpRight, BriefcaseBusiness, FileUp, GraduationCap, Mail, MessageSquareText, ShieldCheck } from "lucide-react";
 import { useLocation } from "react-router-dom";
 
-const email = "abhishekdixit9719@gmail.com";
+const email = "contact@cipetgyan.me";
 const netlifyFormsEnabled = import.meta.env.VITE_NETLIFY_FORMS_ENABLED === "true";
 const resumeUploadsEnabled = import.meta.env.VITE_NETLIFY_RESUME_UPLOADS_ENABLED === "true";
 const formNames = { general: "general-enquiry", employer: "employer-recruitment", candidate: "candidate-profile" };
@@ -117,7 +117,7 @@ const Contact = () => {
         </PreviewForm>}
       </div>
     </section>
-    <section className="contact-direct-section"><div className="page-container contact-direct-inner"><div><span className="eyebrow">PREFER EMAIL?</span><h2>Contact CIPET GYAN directly</h2><p>For account, payment, refund or educational-content queries, use the existing support email.</p></div><a className="email-contact" href={`mailto:${email}`}><Mail size={19} /><span><strong>Email CIPET GYAN</strong><small>{email}</small></span><ArrowUpRight size={16} /></a></div></section>
+    <section className="contact-direct-section"><div className="page-container contact-direct-inner"><div><span className="eyebrow">PREFER EMAIL?</span><h2>Contact CIPET GYAN directly</h2><p>For general enquiries, email {email}. For account, payment, refund or learning support, email support@cipetgyan.me.</p></div><div className="contact-email-list"><a className="email-contact" href={`mailto:${email}`}><Mail size={19} /><span><strong>General enquiries</strong><small>{email}</small></span><ArrowUpRight size={16} /></a><a className="email-contact" href="mailto:support@cipetgyan.me"><Mail size={19} /><span><strong>Account and learning support</strong><small>support@cipetgyan.me</small></span><ArrowUpRight size={16} /></a></div></div></section>
     <div className="page-container contact-safety-note"><ShieldCheck /><p>Do not upload passwords, government ID, financial records or payment credentials. Uploaded resumes are processed through Netlify Forms and may be available to authorized site administrators and configured notification recipients.</p></div>
   </main>;
 };

@@ -29,7 +29,7 @@ const AccountDeletion = () => {
       <section className="account-deletion-section" aria-labelledby="email-deletion">
         <h2 id="email-deletion">Request deletion without the app</h2>
         <p>Email us from the email address registered to your CIPET GYAN account. Ask us to delete your account and associated data. We may contact you to verify that you own the account before processing the request.</p>
-        <a className="hero-button account-deletion-button" href="mailto:abhishekdixit9719@gmail.com?subject=CIPET%20GYAN%20account%20deletion%20request">
+        <a className="hero-button account-deletion-button" href="mailto:support@cipetgyan.me?subject=CIPET%20GYAN%20account%20deletion%20request">
           Request account deletion by email
         </a>
         <p className="account-deletion-note">Do not include your password in the email.</p>

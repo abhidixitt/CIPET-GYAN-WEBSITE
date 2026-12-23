@@ -26,7 +26,7 @@ const RefundPolicy = () => {
       </section>
       <section className="privacy-policy-section">
         <h2>How to request help</h2>
-        <p>For Google Play Billing purchases, use Google Play's purchase support and refund process; you may also contact us for help locating the transaction. For Razorpay transactions, email <a href="mailto:abhishekdixit9719@gmail.com">abhishekdixit9719@gmail.com</a> with your registered account email, course name and transaction or order reference. Never send your password, card number, UPI PIN or one-time code.</p>
+        <p>For Google Play Billing purchases, use Google Play's purchase support and refund process; you may also contact us for help locating the transaction. For Razorpay transactions, email <a href="mailto:support@cipetgyan.me">support@cipetgyan.me</a> with your registered account email, course name and transaction or order reference. Never send your password, card number, UPI PIN or one-time code.</p>
         <p>Approved refunds are returned through the original payment method or provider. Processing time depends on that provider. Applicable law and Google Play or payment-provider rules take precedence over this general policy.</p>
       </section>
       <p className="privacy-policy-home"><Link to="/">Return to CIPET GYAN</Link></p>
