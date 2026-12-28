@@ -1330,7 +1330,6 @@ h1, h2, h3, h4 { letter-spacing: -.04em; }
 .book-preview-page { min-width: 0; margin: 0; padding: 9px; border: 1px solid #e0e8e7; border-radius: 9px; background: #f7f9f8; }
 .book-preview-open { position: relative; display: block; width: 100%; padding: 0; overflow: hidden; border: 0; border-radius: 5px; background: #e8efee; cursor: zoom-in; }
 .book-preview-open img { display: block; width: 100%; height: 300px; object-fit: contain; }
-.book-preview-open > span { position: absolute; right: 7px; bottom: 7px; display: inline-flex; align-items: center; gap: 5px; padding: 6px 8px; border-radius: 5px; color: #fff; background: rgba(9,30,43,.82); font-size: .68rem; }
 .book-preview-open:focus-visible { outline: 3px solid #138b8e; outline-offset: 3px; }
 .book-preview-page img { display: block; width: 100%; height: 300px; object-fit: contain; }
 .book-preview-page figcaption { padding-top: 7px; color: #5e7180; font-size: .72rem; text-align: center; }

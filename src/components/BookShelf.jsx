@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { ArrowRight, Eye, MessageCircle, X, ZoomIn } from "lucide-react";
+import { ArrowRight, Eye, MessageCircle, X } from "lucide-react";
 import { Link } from "react-router-dom";
 import { bookOrderUrl, books } from "../data/books";
 
@@ -18,7 +18,7 @@ const BookCard = ({ book, expanded, onToggle, onPreview }) => (
     {expanded && <div className="book-previews" aria-label={`${book.title} sample pages`}>
       {book.previews.map((image, index) => <figure className="book-preview-page" key={image}>
         <button className="book-preview-open" type="button" onClick={() => onPreview({ image, title: book.title, page: index + 1 })} aria-label={`Zoom ${book.title}, sample page ${index + 1}`}>
-          <img src={image} alt="" loading="lazy" /><span><ZoomIn size={15} /> Zoom sample</span>
+          <img src={image} alt="" loading="lazy" />
         </button>
         <figcaption>Sample page {index + 1}</figcaption>
       </figure>)}
