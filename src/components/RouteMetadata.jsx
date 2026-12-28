@@ -15,7 +15,7 @@ const pageMeta = {
   "/delete-account": ["Account and Data Deletion | CIPET GYAN", "How to request deletion of a CIPET GYAN account and associated personal data."],
 };
 
-const socialImage = "https://cipetgyan.me/cipet-gyan-logo.jpeg";
+const socialImage = "https://cipetgyan.me/cipet-gyan-new-logo.jpeg";
 
 const RouteMetadata = () => {
   const { pathname } = useLocation();

@@ -3,7 +3,7 @@ import path from "node:path";
 import { createServer } from "vite";
 
 const outputRoot = path.resolve("dist");
-const logoUrl = "https://cipetgyan.me/cipet-gyan-logo.jpeg";
+const logoUrl = "https://cipetgyan.me/cipet-gyan-new-logo.jpeg";
 const buildManifest = JSON.parse(await readFile(path.join(outputRoot, ".vite", "manifest.json"), "utf8"));
 const assetUrlsByName = new Map();
 for (const [key, asset] of Object.entries(buildManifest)) {
