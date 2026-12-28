@@ -66,6 +66,8 @@ export const services = [
     audience: "Students preparing for exams and interviews",
     items: ["Plastic processing, plastic testing and plastic material notes", "CIPET entrance preparation and previous-year question-based practice", "Semester examination preparation and technical MCQs", "Polymer science and practical laboratory knowledge", "Interview question banks, e-books and digital learning resources"],
     cta: "Explore study materials",
+    browseHref: "/education/#books",
+    browseCta: "See notes & eBooks",
   },
   {
     number: "07", slug: "industrial-jobs", title: "Industrial Job Updates & Career Opportunities",

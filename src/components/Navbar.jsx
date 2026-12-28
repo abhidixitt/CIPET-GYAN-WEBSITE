@@ -30,7 +30,7 @@ const Navbar = () => {
       <header className={`site-header ${isScrolled ? "is-scrolled" : ""} ${location.pathname !== "/" ? "is-interior" : ""}`}>
       <div className="nav-shell">
         <Link className="brand" to="/" onClick={() => setIsOpen(false)}>
-          <span className="brand-mark"><img src="/cipet-gyan-logo.jpeg" alt="" /></span>
+          <span className="brand-mark"><img src="/cipet-gyan-new-logo.jpeg" alt="" /></span>
           CIPET GYAN
         </Link>
         <nav className={`nav-links ${isOpen ? "is-open" : ""}`} aria-label="Primary navigation">

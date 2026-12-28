@@ -4,6 +4,7 @@ import { Link, useLocation } from "react-router-dom";
 import industryHero from "../assets/plastic industry.jfif";
 import { industries, services } from "../data/siteContent";
 import PlatformShowcase from "../components/PlatformShowcase";
+import BookShelf from "../components/BookShelf";
 
 const AppComingSoonNotice = () => {
   const { search } = useLocation();
@@ -31,6 +32,7 @@ const Home = () => (
         <div className="hero-actions">
           <Link className="button button-primary" to="/services/">Explore our services <ArrowRight size={17} /></Link>
           <Link className="button button-ghost" to="/careers/">Find job opportunities <ArrowUpRight size={16} /></Link>
+          <Link className="button button-ghost" to="/education/#books"><BookOpen size={17} /> Buy eBooks &amp; PDFs</Link>
         </div>
         <a className="hero-scroll" href="#about"><ArrowDown size={16} /> Discover CIPET GYAN</a>
       </div>
@@ -76,6 +78,7 @@ const Home = () => (
 
     <section className="section-pad learning-section" id="education">
       <div className="page-container learning-grid"><div><span className="eyebrow">EDUCATION</span><h2>Build plastics and polymer knowledge.</h2><p>Study notes, exam practice and course guidance.</p><Link className="button button-primary" to="/education/">Explore education <ArrowRight size={16} /></Link></div><div className="learning-tiles"><article><BookOpen /><strong>Technical notes</strong><span>Processing and testing</span></article><article><GraduationCap /><strong>Course guidance</strong><span>Diploma and degree</span></article><article><ShieldCheck /><strong>Industry readiness</strong><span>Interviews and practice</span></article></div></div>
+      <div className="page-container"><BookShelf compact /></div>
     </section>
 
     <PlatformShowcase />

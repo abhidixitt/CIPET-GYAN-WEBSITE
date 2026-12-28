@@ -1,4 +1,4 @@
-import { ArrowRight, ArrowUpRight, Check, CircleHelp } from "lucide-react";
+import { ArrowRight, ArrowUpRight, BookOpen, Check, CircleHelp } from "lucide-react";
 import { Link } from "react-router-dom";
 import { services } from "../data/siteContent";
 
@@ -9,6 +9,7 @@ const Services = () => <main className="interior-page">
     <div className="detail-service-content"><h2>{service.title}</h2><p className="detail-service-summary">{service.summary}</p><p className="detail-audience"><strong>For:</strong> {service.audience}</p>
       <details className="service-more"><summary>See what is included</summary><div><ul className="check-list">{service.items.map((item) => <li key={item}><Check size={16} />{item}</li>)}</ul>{service.roles && <><h3>Example roles</h3><ul className="check-list compact-list">{service.roles.map((item) => <li key={item}><Check size={16} />{item}</li>)}</ul></>}{service.industries && <><h3>Industries</h3><div className="tag-list">{service.industries.map((item) => <span key={item}>{item}</span>)}</div></>}</div></details>
       <Link className="text-action" to={`/contact/?service=${service.slug}`}>{service.cta} <ArrowUpRight size={16} /></Link>
+      {service.browseHref && <Link className="button button-primary service-browse-button" to={service.browseHref}><BookOpen size={16} />{service.browseCta}</Link>}
     </div>
   </article>)}</section>
   <section className="closing-cta"><div className="page-container closing-cta-inner"><div><span className="eyebrow">LET’S CONNECT</span><h2>Need support?</h2><p>Send us an enquiry and we’ll guide you.</p></div><Link className="button button-light" to="/contact/">Contact us <ArrowRight size={16} /></Link></div></section>
