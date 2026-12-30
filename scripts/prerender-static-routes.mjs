@@ -4,6 +4,7 @@ import { createServer } from "vite";
 
 const outputRoot = path.resolve("dist");
 const logoUrl = "https://cipetgyan.me/cipet-gyan-new-logo.jpeg";
+const homepageShareImage = "https://cipetgyan.me/images/cipet-share-preview.jpg";
 const buildManifest = JSON.parse(await readFile(path.join(outputRoot, ".vite", "manifest.json"), "utf8"));
 const assetUrlsByName = new Map();
 for (const [key, asset] of Object.entries(buildManifest)) {
@@ -13,7 +14,7 @@ for (const [key, asset] of Object.entries(buildManifest)) {
   }
 }
 const routes = [
-  ["/", "CIPET GYAN | Plastics & Polymer Knowledge, Careers and Support", "Independent plastics and polymer platform for technical education, career support, recruitment assistance and industrial consultancy."],
+  ["/", "CIPET GYAN | Plastics & Polymer Learning", "Study resources, video lessons, mock tests, and career support for CIPET students."],
   ["/about", "About CIPET GYAN | Independent Plastics & Polymer Platform", "Learn about CIPET GYAN, an independent technical education, career support and industry guidance platform."],
   ["/services", "Our Services | CIPET GYAN", "Explore technical education, recruitment support, career guidance, laboratory support and consultancy services."],
   ["/careers", "Careers & Jobs | CIPET GYAN", "Explore plastics and polymer job updates, candidate support and recruitment coordination."],
@@ -37,6 +38,8 @@ function withMetadata(html, route, title, description) {
   const url = `https://cipetgyan.me${route === "/" ? "/" : `${route}/`}`;
   const safeTitle = escapeHtml(title);
   const safeDescription = escapeHtml(description);
+  const image = route === "/" ? homepageShareImage : logoUrl;
+  const imageAlt = route === "/" ? "CIPET GYAN plastics and polymer learning" : "CIPET GYAN logo";
   let page = html;
   const replace = (pattern, value) => { page = page.replace(pattern, value); };
   replace(/<title>.*?<\/title>/, `<title>${safeTitle}</title>`);
@@ -45,10 +48,13 @@ function withMetadata(html, route, title, description) {
   replace(/<meta property="og:title" content="[^"]*"\s*\/>/, `<meta property="og:title" content="${safeTitle}" />`);
   replace(/<meta property="og:description" content="[^"]*"\s*\/>/, `<meta property="og:description" content="${safeDescription}" />`);
   replace(/<meta property="og:url" content="[^"]*"\s*\/>/, `<meta property="og:url" content="${url}" />`);
-  replace(/<meta property="og:image" content="[^"]*"\s*\/>/, `<meta property="og:image" content="${logoUrl}" />`);
+  replace(/<meta property="og:image" content="[^"]*"\s*\/>/, `<meta property="og:image" content="${image}" />`);
+  replace(/<meta property="og:image:width" content="[^"]*"\s*\/>/, route === "/" ? '<meta property="og:image:width" content="1200" />' : "");
+  replace(/<meta property="og:image:height" content="[^"]*"\s*\/>/, route === "/" ? '<meta property="og:image:height" content="630" />' : "");
+  replace(/<meta property="og:image:alt" content="[^"]*"\s*\/>/, `<meta property="og:image:alt" content="${imageAlt}" />`);
   replace(/<meta name="twitter:title" content="[^"]*"\s*\/>/, `<meta name="twitter:title" content="${safeTitle}" />`);
   replace(/<meta name="twitter:description" content="[^"]*"\s*\/>/, `<meta name="twitter:description" content="${safeDescription}" />`);
-  replace(/<meta name="twitter:image" content="[^"]*"\s*\/>/, `<meta name="twitter:image" content="${logoUrl}" />`);
+  replace(/<meta name="twitter:image" content="[^"]*"\s*\/>/, `<meta name="twitter:image" content="${image}" />`);
   return page;
 }
 
