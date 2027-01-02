@@ -15,6 +15,6 @@ const Footer = () => <footer className="site-footer">
       <a className="footer-telegram" href="https://t.me/cipetgyan" target="_blank" rel="noreferrer"><Send size={14} aria-hidden="true" /> Join CIPET GYAN on Telegram</a>
     </div>
   </div>
-  <div className="page-container footer-bottom"><span>© 2026 CIPET GYAN. All rights reserved.</span><span>Technical Knowledge | Career Support | Recruitment | Industrial Consultancy</span></div>
+  <div className="page-container footer-bottom"><span>© {new Date().getFullYear()} CIPET GYAN. All rights reserved.</span><span>Technical Knowledge | Career Support | Recruitment | Industrial Consultancy</span></div>
 </footer>;
 export default Footer;
